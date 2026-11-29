@@ -23,23 +23,25 @@ const referenciasUtilizadas = new Map();
 // ==========================================
 const tabelaPrecos = {
   // MEGAS VODACOM
-  "93": "5GB",
-  "178": "10GB",
-  "267": "15GB",
-  "356": "20GB",
-  "445": "25GB",
-  "534": "30GB",
-  "712": "40GB",
-  "890": "50GB",
-  "1068": "60GB",
-  "1246": "70GB",
-  "1424": "80GB",
-  "1602": "90GB",
-  "1780": "100GB",
-  "2670": "150GB",
-  "3560": "200GB",
-  "4450": "250GB",
-  "5340": "300GB",
+{
+  "95": "5GB",
+  "185": "10GB",
+  "278": "15GB",
+  "370": "20GB",
+  "463": "25GB",
+  "555": "30GB",
+  "740": "40GB",
+  "925": "50GB",
+  "1110": "60GB",
+  "1295": "70GB",
+  "1480": "80GB",
+  "1665": "90GB",
+  "1850": "100GB",
+  "2775": "150GB",
+  "3700": "200GB",
+  "4625": "250GB",
+  "5550": "300GB"
+}
 
   // SALDO
   "18": "20MT Saldo",
@@ -290,35 +292,33 @@ async function connectToWhatsApp() {
 
         await sock.sendMessage(jid, { text: admOnTexto }, { quoted: msg }).catch(() => {});
         return;
-      }
+    if (comando === 'tabela') {
+  const tabelaTexto = `🔥 𝐓𝐀𝐁𝐄𝐋𝐀 𝐃𝐀 𝐕𝐎𝐃𝐀𝐂𝐎𝐌 🔥\n` +
+    `📦 Stocks DISPONÍVEIS\n\n` +
+    `🔹 5GB ➜ 95MT\n` +
+    `🔹 10GB ➜ 185MT\n` +
+    `🔹 15GB ➜ 278MT\n` +
+    `🔹 20GB ➜ 370MT\n` +
+    `🔹 25GB ➜ 463MT\n` +
+    `🔹 30GB ➜ 555MT\n` +
+    `🔹 40GB ➜ 740MT\n` +
+    `🔹 50GB ➜ 925MT\n` +
+    `🔹 60GB ➜ 1.110MT\n` +
+    `🔹 70GB ➜ 1.295MT\n` +
+    `🔹 80GB ➜ 1.480MT\n` +
+    `🔹 90GB ➜ 1.665MT\n` +
+    `🔹 100GB ➜ 1.850MT\n` +
+    `🔹 150GB ➜ 2.775MT\n` +
+    `🔹 200GB ➜ 3.700MT\n` +
+    `🔹 250GB ➜ 4.625MT\n` +
+    `🔹 300GB ➜ 5.550MT\n\n` +
+    `💡 *Dica:* Tenha um pacote mensal ativo para acumular a validade!\n\n` +
+    `✅ Sistema Seguro\n` +
+    `⚡ Entrega Rápida`;
 
-      if (comando === 'tabela') {
-        const tabelaTexto = `🔥 𝐓𝐀𝐁𝐄𝐋𝐀 𝐃𝐀 𝐕𝐎𝐃𝐀𝐂𝐎𝐌 🔥\n` +
-          `📦 Stocks DISPONÍVEIS\n\n` +
-          `🔹 5GB ➜ 93MT\n` +
-          `🔹 10GB ➜ 178MT\n` +
-          `🔹 15GB ➜ 267MT\n` +
-          `🔹 20GB ➜ 356MT\n` +
-          `🔹 25GB ➜ 445MT\n` +
-          `🔹 30GB ➜ 534MT\n` +
-          `🔹 40GB ➜ 712MT\n` +
-          `🔹 50GB ➜ 890MT\n` +
-          `🔹 60GB ➜ 1.068MT\n` +
-          `🔹 70GB ➜ 1.246MT\n` +
-          `🔹 80GB ➜ 1.424MT\n` +
-          `🔹 90GB ➜ 1.602MT\n` +
-          `🔹 100GB ➜ 1.780MT\n` +
-          `🔹 150GB ➜ 2.670MT\n` +
-          `🔹 200GB ➜ 3.560MT\n` +
-          `🔹 250GB ➜ 4.450MT\n` +
-          `🔹 300GB ➜ 5.340MT\n\n` +
-          `💡 *Dica:* Tenha um pacote mensal ativo para acumular a validade!\n\n` +
-          `✅ Sistema Seguro\n` +
-          `⚡ Entrega Rápida`;
-
-        await sock.sendMessage(jid, { text: tabelaTexto }, { quoted: msg }).catch(() => {});
-        return;
-      }
+  await sock.sendMessage(jid, { text: tabelaTexto }, { quoted: msg }).catch(() => {});
+  return;
+}
 
       if (comando === 'saldo') {
         const saldoTexto = `🔥 𝐓𝐀𝐁𝐄🇱𝐀 𝐃🇪 𝐒𝐀🇱𝐃𝐎 🔥\n` +
