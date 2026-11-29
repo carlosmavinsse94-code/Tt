@@ -24,7 +24,7 @@ const referenciasUtilizadas = new Map();
 const tabelaPrecos = {
   // MEGAS VODACOM
 {
-  "95": "5GB",
+  "97": "5GB",
   "185": "10GB",
   "278": "15GB",
   "370": "20GB",
@@ -296,7 +296,7 @@ async function connectToWhatsApp() {
       if (comando === 'tabela') {
   const tabelaTexto = `🔥 𝐓𝐀𝐁𝐄𝐋𝐀 𝐃𝐀 𝐕𝐎𝐃𝐀𝐂𝐎𝐌 🔥\n` +
           `📦 Stocks DISPONÍVEIS\n\n` +
-          `🔹 5GB ➜ 95MT\n` +
+          `🔹 5GB ➜ 97MT\n` +
           `🔹 10GB ➜ 185MT\n` +
           `🔹 15GB ➜ 278MT\n` +
           `🔹 20GB ➜ 370MT\n` +
