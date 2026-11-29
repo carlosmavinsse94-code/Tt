@@ -292,29 +292,30 @@ async function connectToWhatsApp() {
 
         await sock.sendMessage(jid, { text: admOnTexto }, { quoted: msg }).catch(() => {});
         return;
-    if (comando === 'tabela') {
+
+      if (comando === 'tabela') {
   const tabelaTexto = `🔥 𝐓𝐀𝐁𝐄𝐋𝐀 𝐃𝐀 𝐕𝐎𝐃𝐀𝐂𝐎𝐌 🔥\n` +
-    `📦 Stocks DISPONÍVEIS\n\n` +
-    `🔹 5GB ➜ 95MT\n` +
-    `🔹 10GB ➜ 185MT\n` +
-    `🔹 15GB ➜ 278MT\n` +
-    `🔹 20GB ➜ 370MT\n` +
-    `🔹 25GB ➜ 463MT\n` +
-    `🔹 30GB ➜ 555MT\n` +
-    `🔹 40GB ➜ 740MT\n` +
-    `🔹 50GB ➜ 925MT\n` +
-    `🔹 60GB ➜ 1.110MT\n` +
-    `🔹 70GB ➜ 1.295MT\n` +
-    `🔹 80GB ➜ 1.480MT\n` +
-    `🔹 90GB ➜ 1.665MT\n` +
-    `🔹 100GB ➜ 1.850MT\n` +
-    `🔹 150GB ➜ 2.775MT\n` +
-    `🔹 200GB ➜ 3.700MT\n` +
-    `🔹 250GB ➜ 4.625MT\n` +
-    `🔹 300GB ➜ 5.550MT\n\n` +
-    `💡 *Dica:* Tenha um pacote mensal ativo para acumular a validade!\n\n` +
-    `✅ Sistema Seguro\n` +
-    `⚡ Entrega Rápida`;
+          `📦 Stocks DISPONÍVEIS\n\n` +
+          `🔹 5GB ➜ 95MT\n` +
+          `🔹 10GB ➜ 185MT\n` +
+          `🔹 15GB ➜ 278MT\n` +
+          `🔹 20GB ➜ 370MT\n` +
+          `🔹 25GB ➜ 463MT\n` +
+          `🔹 30GB ➜ 555MT\n` +
+          `🔹 40GB ➜ 740MT\n` +
+          `🔹 50GB ➜ 925MT\n` +
+          `🔹 60GB ➜ 1.110MT\n` +
+          `🔹 70GB ➜ 1.295MT\n` +
+          `🔹 80GB ➜ 1.480MT\n` +
+          `🔹 90GB ➜ 1.665MT\n` +
+          `🔹 100GB ➜ 1.850MT\n` +
+          `🔹 150GB ➜ 2.775MT\n` +
+          `🔹 200GB ➜ 3.700MT\n` +
+          `🔹 250GB ➜ 4.625MT\n` +
+          `🔹 300GB ➜ 5.550MT\n\n` +
+          `💡 *Dica:* Tenha um pacote mensal ativo para acumular a validade!\n\n` +
+          `✅ Sistema Seguro\n` +
+          `⚡ Entrega Rápida`;
 
   await sock.sendMessage(jid, { text: tabelaTexto }, { quoted: msg }).catch(() => {});
   return;
