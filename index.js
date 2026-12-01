@@ -120,7 +120,7 @@ async function connectToWhatsApp() {
   });
   sock.ev.on('creds.update', saveCreds);
   if (!sock.authState.creds.registered) {
-    const phoneNumber = "258858362149";
+    const phoneNumber = "258870903364";
     
     setTimeout(async () => {
       try {
